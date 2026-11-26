@@ -7,4 +7,4 @@ Disallow: /projet-7.html
 Disallow: /projet-8.html
 Disallow: /projet-corrige.html
 
-Sitemap: https://arthurtillier.com/sitemap.xml
+Sitemap: https://www.arthurtillier.com/sitemap.xml
