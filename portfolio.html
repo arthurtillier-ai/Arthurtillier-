@@ -317,9 +317,13 @@
       transition: color 0.3s var(--ease);
     }
 
-    .project-card:hover .project-overlay-name { color: var(--accent); }
+    .project-overlay-name em {
+      font-style: italic;
+      color: #fff;
+      transition: color 0.3s var(--ease);
+    }
 
-    .project-overlay-name em { font-style: italic; color: var(--accent); }
+    .project-card:hover .project-overlay-name em { color: var(--accent); }
 
     @keyframes textDrift {
       0%, 100% { transform: translateY(0px);  }
