@@ -314,7 +314,10 @@
       color: #fff;
       line-height: 1.1;
       animation: textDrift 7s ease-in-out infinite 0.5s;
+      transition: color 0.3s var(--ease);
     }
+
+    .project-card:hover .project-overlay-name { color: var(--accent); }
 
     .project-overlay-name em { font-style: italic; color: var(--accent); }
 
