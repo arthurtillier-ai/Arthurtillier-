@@ -347,7 +347,8 @@
     /* Photo large (occupe 2 colonnes) */
     .photo-item.large { grid-column: span 2; aspect-ratio: 16/9; }
 
-    .photo-item img {
+    .photo-item img,
+    .photo-item video {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -356,7 +357,8 @@
       transition: transform 0.55s ease, filter 0.55s ease;
     }
 
-    .photo-item:hover img {
+    .photo-item:hover img,
+    .photo-item:hover video {
       transform: scale(1.04);
       filter: brightness(1);
     }
@@ -614,7 +616,7 @@
 
       <!-- Photo 2 — portrait -->
       <div class="photo-item portrait reveal">
-        <img loading="lazy" src="images/tnf/the-north-face-run-th3-numb3rs-brand-film-reel.mp4" alt="The North Face Run Th3 Numb3rs brand commercial film reel — Arthur Tillier Director & DOP" />
+        <video src="images/tnf/the-north-face-run-th3-numb3rs-brand-film-reel.mp4" autoplay muted loop playsinline aria-label="The North Face Run Th3 Numb3rs brand commercial film reel — Arthur Tillier Director & DOP"></video>
         <!-- <img loading="lazy" src="photo2.jpg" alt="Photo de tournage 2" /> -->
         <span class="photo-numero"></span>
       </div>
